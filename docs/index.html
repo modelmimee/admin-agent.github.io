@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI‑Power Platform — connect-master-ai</title>
+  <link rel="stylesheet" href="/docs/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI‑Power Platform</h1>
+      <p class="tag">Dashboard • Tools • Docs</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h2>ยินดีต้อนรับสู่ AI‑Power Platform</h2>
+        <p>แพลตฟอร์มสำหรับจัดการและแสดงผลข้อมูล AI — dashboard ทั่วไป (overview), เอกสารการติดตั้ง และลิงก์ดาวน์โหลดสำหรับ extension</p>
+        <p>
+          <a class="btn" href="#dashboard">เปิด Dashboard (ตัวอย่าง)</a>
+          <a class="btn ghost" href="#docs">เอกสาร</a>
+        </p>
+      </section>
+
+      <section id="overview">
+        <h3>ภาพรวม</h3>
+        <p>นี่คือหน้าเริ่มต้นแบบ static ที่คุณสามารถใช้เป็น Landing page สำหรับโปรเจค extension และ AI dashboard ของคุณได้ — ผมจะแนะนำขั้นตอนถัดไปเพื่อขยายเป็นแอปแบบ Interactive (React) เมื่อพร้อม</p>
+      </section>
+
+      <section id="dashboard">
+        <h3>Dashboard (ตัวอย่าง)</h3>
+        <p>ตัวอย่าง placeholder ของ dashboard — แทนที่ส่วนนี้ด้วยแอปจริงหรือเชื่อมต่อไปยัง /webapp หรือ subpath อื่นเมื่อพร้อม</p>
+        <div class="card">
+          <h4>Overview Metrics</h4>
+          <ul>
+            <li>Active Users: —</li>
+            <li>Requests / min: —</li>
+            <li>Model status: —</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="docs">
+        <h3>เอกสารด่วน (Quickstart)</h3>
+        <ol>
+          <li>เปิด Settings → Pages ใน repo แล้วเลือก Branch: <code>main</code> และ Folder: <code>/docs</code></li>
+          <li>รอการเผยแพร่ (ปกติไม่กี่นาที) แล้วเว็บจะอยู่ที่ <code>https://connect-master-ai.github.io/icloud.home/</code> (หรือ URL ของ org)</li>
+          <li>เมื่อพร้อมจะพัฒนา dashboard แบบ interactive ให้สร้าง React app ในโฟลเดอร์ <code>/webapp</code> และตั้ง workflow ที่ build → deploy ���ปยัง <code>/docs</code> หรือ gh-pages</li>
+        </ol>
+      </section>
+
+      <section id="contact">
+        <h3>ติดต่อ / ข้อมูลเพิ่มเติม</h3>
+        <p>Owner: connect-master-ai</p>
+        <p>Repository: <a href="https://github.com/connect-master-ai/icloud.home">connect-master-ai/icloud.home</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>สร้างโดยทีมงาน connect-master-ai • หน้า static เริ่มต้น</p>
+    </footer>
+  </div>
+</body>
+</html>
